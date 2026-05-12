@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="menu-btn">☰</div>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/International_Pok%C3%A9mon_logo.svg/1280px-International_Pok%C3%A9mon_logo.svg.png" 
+                 alt="Pokémon" class="pokemon-logo">
+            <div class="menu-btn">☀️</div>
+        </header>
+
+        <div class="navigations">
+            <!-- Search -->
+            <div class="search-container">
+                <span class="search-icon">🔍</span>
+                <input type="text" class="search-bar" placeholder="Search for a Pokémon...">
+            </div>
+
+            <!-- Filter -->
+            <div class="filter-group">
+                <button class="filter-btn">
+                    Filter by types (1) <span>▼</span>
+                </button>
+                <button class="filter-btn" style="width: 52px; justify-content: center;">⇳</button>
+            </div>
+        </div>
+
+        <!-- Pokémon Grid -->
+        <div class="pokemon-grid">
+
+            <!-- Meowscarada -->
+            <div class="pokemon-card">
+                <div class="card-header">
+                    <span class="pokemon-number">#0908</span>
+                    <span class="heart">♡</span>
+                </div>
+                <div class="pokemon-image-container meowscarada-bg">
+                    <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/908.png" 
+                         alt="Meowscarada" class="pokemon-image">
+                </div>
+                <h3 class="pokemon-name">Meowscarada</h3>
+                <div class="card-footer">
+                    <span class="type-badge" style="background:#4ade80; color:#14532d;">🌿 GRASS</span>
+                    <button class="arrow-btn">→</button>
+                </div>
+            </div>
+
+            <!-- Pawniard -->
+            <div class="pokemon-card">
+                <div class="card-header">
+                    <span class="pokemon-number">#0624</span>
+                    <span class="heart">♡</span>
+                </div>
+                <div class="pokemon-image-container pawniard-bg">
+                    <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/624.png" 
+                         alt="Pawniard" class="pokemon-image">
+                </div>
+                <h3 class="pokemon-name">Pawniard</h3>
+                <div class="card-footer">
+                    <span class="type-badge" style="background:#64748b; color:white;">⚔️ DARK / STEEL</span>
+                    <button class="arrow-btn">→</button>
+                </div>
+            </div>
+
+            <!-- Houndoom -->
+            <div class="pokemon-card">
+                <div class="card-header">
+                    <span class="pokemon-number">#0229</span>
+                    <span class="heart">♡</span>
+                </div>
+                <div class="pokemon-image-container houndoom-bg">
+                    <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/229.png" 
+                         alt="Houndoom" class="pokemon-image">
+                </div>
+                <h3 class="pokemon-name">Houndoom</h3>
+                <div class="card-footer">
+                    <span class="type-badge" style="background:#f97316; color:white;">🔥 DARK / FIRE</span>
+                    <button class="arrow-btn">→</button>
+                </div>
+            </div>
+
+            <!-- Inkay -->
+            <div class="pokemon-card">
+                <div class="card-header">
+                    <span class="pokemon-number">#0686</span>
+                    <span class="heart">♡</span>
+                </div>
+                <div class="pokemon-image-container inkay-bg">
+                    <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/686.png" 
+                         alt="Inkay" class="pokemon-image">
+                </div>
+                <h3 class="pokemon-name">Inkay</h3>
+                <div class="card-footer">
+                    <span class="type-badge" style="background:#8b5cf6; color:white;">💧 DARK / PSYCHIC</span>
+                    <button class="arrow-btn">→</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <div class="nav-item">
+                <div class="nav-icon" style="background:#dbeafe;">⚪</div>
+                <div class="bottom-text">
+                    <div class="nav-title">Explore</div>
+                    <div class="nav-desc">Discover all your<br>favorite Pokémon</div>
+                </div>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon" style="background:#d1fae5;">🌿</div>
+                <div class="bottom-text">
+                    <div class="nav-title">Filter</div>
+                    <div class="nav-desc">Find Pokémon by<br>types and abilities</div>
+                </div>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon" style="background:#fef3c7;">⭐</div>
+                <div class="bottom-text">
+                    <div class="nav-title">Collection</div>
+                    <div class="nav-desc">Save and manage<br>your collection</div>
+                </div>
+            </div>
+            <div class="nav-item">
+                <div class="nav-icon" style="background:#f3e8ff;">📊</div>
+                <div class="bottom-text">
+                    <div class="nav-title">Stats</div>
+                    <div class="nav-desc">View stats and learn<br>about Pokémon</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            © 2024 Pokémon. All rights reserved.
+        </footer>
+    </div>
+</body>
+</html>
